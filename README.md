@@ -3,6 +3,11 @@
 The instant privacy layer for macOS screen sharing, streaming and recording. Press a hotkey and a box
 covers names, emails, API keys, DMs or a whole window. Boxes can follow a window as it moves.
 
+<img src="docs/redacted-example.png" alt="RedactBox solid boxes covering network details in a screenshot" width="380">
+
+*Network details covered with Solid Black boxes before publishing.*
+
+
 **Fully offline.** No network access, no analytics. Nothing on your screen is ever saved, and boxes
 and pins are gone when you quit.
 
