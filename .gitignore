@@ -1,0 +1,7 @@
+build/
+backup-*/
+*.tgz
+*.app
+.DS_Store
+xcuserdata/
+DerivedData/

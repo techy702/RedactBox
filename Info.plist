@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>CFBundleName</key><string>RedactBox</string>
+  <key>CFBundleDisplayName</key><string>RedactBox</string>
+  <key>CFBundleIdentifier</key><string>com.revtech.redactbox</string>
+  <key>CFBundleExecutable</key><string>RedactBox</string>
+  <key>CFBundlePackageType</key><string>APPL</string>
+  <key>CFBundleShortVersionString</key><string>2.1</string>
+  <key>CFBundleVersion</key><string>3</string>
+  <key>LSMinimumSystemVersion</key><string>14.0</string>
+  <key>LSUIElement</key><false/>
+  <key>CFBundleIconFile</key><string>AppIcon</string>
+  <key>NSHighResolutionCapable</key><true/>
+  <key>NSHumanReadableCopyright</key><string>RedactBox — offline privacy boxes for screen sharing and recording.</string>
+  <key>CFBundleURLTypes</key>
+  <array>
+    <dict>
+      <key>CFBundleURLName</key><string>com.revtech.redactbox</string>
+      <key>CFBundleURLSchemes</key><array><string>redactbox</string></array>
+    </dict>
+  </array>
+</dict>
+</plist>
